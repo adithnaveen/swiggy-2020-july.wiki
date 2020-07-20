@@ -147,6 +147,127 @@ github.com/yourname/repo
    
 
 
+------------------------------------------------------------------------
+
+
+GO Lang 
+
+
+
+C / C++ 
+    Socket programming 
+    Threading (fork) 
+    Matrix Multiplication 
+    Doing system calls 
+    open MP - parallel programming 
+    Terminal base file explorer 
+    Computer Graphics 
+    Gaming - TIC-TAC-TOE 
+    Oops Works  (encapsulation, polymorphism, pure virtual function, inheritance) 
+    Design Pattern 
+    recursion 
+    regex 
+    Data structures + LinkedList 
+    Semi conductor 
+       Remote Control 
+       Heater 
+       Light controller 
+
+
+Java 
+    Tomcat  - HTTP -> servlet 
+    Slow 
+    will not talk to computers directly 
+    Hashcode 
+
+
+go Lang - 
+will look like c 
+
+
+C/ C++ - x pages 
+JAVA - x+x pages 
+   class myclass extends Thread {
+      public void run() {
+      // bl 
+     }
+    }
+
+class myclass implements Runnable {
+  public void run() {
+      // bl 
+     }
+}
+
+go lang - x-50% (very compact) + C + Java + API (web server, socket programming, rest server) 
+ver 1.0 2012
+ver 1.14 2020 
+
+
+
+- c code - it return a the value to OS + the executable is in underlying OS (WIN-WIN, MAC-MAC) 
+#include <conio.h>
+#include <stdio.h>
+
+void main(){
+  printf("hi") ;
+  return ; 
+}
+
+- java program (platform, WIN-MAC, MAC-LINUX) 
+public class HelloWorld {
+     public static void main(String args[]){
+       System.out.println("hello") 
+    }
+}
+
+
+
+
+
+
+
+
+
+var x := 25
+
+
+print statement in java 
+
+// since System is a class, and class shall have pascal casing (Starts with Upper Case, every words first char is Uppercase ) 
+System.out.println("Hlo") ; 
+
+
+
+
+step 1: write program 
+step 2: go run program.go 
+or 
+> go build program.go
+> ./program 
+
+to see documentation 
+> go doc <pkg-name>
+ex: 
+> go doc fmt 
+
+to format your source code 
+> go fmt program.go 
+ 
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
 
 
 
