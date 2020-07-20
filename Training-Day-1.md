@@ -2,8 +2,11 @@
 
 
 shashi - c++, python, go is new (M.Tech)
+
 varun - M.Tech IIIT hyd,, c++, python, java 
+
 adithya - M.Tech IIIT allahabad, C++, Python, Java 
+
 aarthi - M.tech CS, C++, Python 
 abhishek - btech IT, IIIT Hyd, c++, python 
 adithya Ranjan - VIT vellur, 
