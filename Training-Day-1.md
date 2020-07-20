@@ -295,8 +295,13 @@ export GOBIN=/Volumes/Kanchan/MyTrainings/swiggy-2020/workspace/go-works-goland/
 
 
 
+Packaging blog 
+----------------------------------------
+https://golang.org/pkg/go/build/
 
 
+you can get the list of the supported OS in this format 
+$ go tool dist list
 
 
 
