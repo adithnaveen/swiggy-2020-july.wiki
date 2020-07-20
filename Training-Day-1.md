@@ -8,14 +8,23 @@ varun - M.Tech IIIT hyd,, c++, python, java
 adithya - M.Tech IIIT allahabad, C++, Python, Java 
 
 aarthi - M.tech CS, C++, Python 
+
 abhishek - btech IT, IIIT Hyd, c++, python 
+
 adithya Ranjan - VIT vellur, 
+
 anshuman - IT, C++, Python, java exp
+
 bhavi - IIIT IT hyd, C, C++, python 
+
 deepanshu - IIIT Allahabad - knows basics of Go 
+
 Hemanth - CS NIT Bhopal - java 
+
 Karthik - BTech, RVCE EC, c, c++ 
+
 Milan - VIT swiggy with 6 months, go lang, Java 
+
 
 
 
@@ -90,20 +99,35 @@ git config --global alias.<alias-name> <git-command>.  ???
 
 
 https://github.com/shubham491/swiggy-2020
+
 https://github.com/rt30/Swiggy-2020-rt
+
 https://github.com/adityaranjan65
+
 https://github.com/aadithyamd/swiggy-bootcamp.git
+
 https://github.com/upadhyay-p/swiggy-bootcamp
+
 https://github.com/swap-pakhare/test
+
 https://github.com/naga-hemanth/TempTraining
+
 https://github.com/dgoyal888/swiggy-bootcamp
+
 https://github.com/shashijangra22/swiggy-training
+
 https://github.com/abhi-121/swiggy-2020-july
+
 https://github.com/shyamal2021/Swiggy_bootcamp
+
 https://github.com/karthik-blip/swiggy-2020-july 
+
 https://github.com/BhaviD/Swiggy_Bootcamp
+
 https://github.com/varungupte/Swiggy-GIT-Training
+
 https://github.com/swiggy-test/swiggy-2020
+
 https://github.com/rohan-rvb/TestRepo
 
 
