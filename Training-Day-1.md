@@ -256,12 +256,17 @@ to format your source code
  
 
 
+--- 
 
+src bin pkg 
 
-
-
-    
-
+export GOPATH=/Volumes/Kanchan/MyTrainings/swiggy-2020/workspace/go-works-goland/go-structuring
+export GOBIN=/Volumes/Kanchan/MyTrainings/swiggy-2020/workspace/go-works-goland/go-structuring/bin
+> cd src <enter> 
+> go install Test.go (this will create an executable file in bin )   
+> cd ../bin 
+> ls (Test) 
+> ./Test <enter> 
 
 
 
