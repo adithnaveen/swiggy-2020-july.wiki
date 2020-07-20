@@ -16,6 +16,11 @@ deepanshu - IIIT Allahabad - knows basics of Go
 Hemanth - CS NIT Bhopal - java 
 Karthik - BTech, RVCE EC, c, c++ 
 Milan - VIT swiggy with 6 months, go lang, Java 
+
+
+
+
+
 poonganam - IIIT Hyd, EC Familiar with go,
 priya -  IIIT hyd, swiggy intern, c++, python 
 Rohan - Btech IT, IIIT - swiggy working 
@@ -124,7 +129,25 @@ git commit -m "added some files"
 > git merge new-branch 
 
 > git push origin master 
-> git puth origin new-branch 
+> git push origin new-branch 
+
+
+
+
+github.com/yourname/repo 
+- Developer 
+    Dev code 
+- Testers 
+    Test Cases 
+- DevOps 
+    no test cases 
+    executable 
+    only source code (application logic) 
+- Automation 
+   
+
+
+
 
 
 
