@@ -155,6 +155,79 @@ type MyString string
 
 
 
+type Animal interface {
+    Speack() string 
+    Walk() string 
+    Age() int 
+}
+
+
+ints -> slice  []int 
+
+IntSlice attaches the methods of Interface to []int, sorting in increasing order.
+
+ints-> 
+type Interface interface {
+    Len() int
+    Less(i, j int) bool
+    Swap(i, j int)
+}
+
+sort.Sort(sort.Reverse([] int))
+sort.Sort(sort.Reverse(sort.IntSlice(ints))
+
+
+----------------------------------------------
+[2] - arrays , []  - slice (only Value) 
+
+Key, Value (Map) 
+"Harry", "#123, Conconrd Street, Virginia" 
+123, "Harry" 
+
+in java 
+-----------------
+interface MyInterface{
+    void speak(); 
+}
+
+// it is a mandate to override the method in child class 
+class Dog implements MyInterface. {
+     void speak(){} 
+}
+
+
+c++ 
+----------------------- 
+
+class SomeClass{
+    void someFunction()=0 
+}
+
+class Dog : SomeClass. {
+public :    
+   void someFunction(){}
+}
+
+
+
+## Program 
+-------------------------- 
+1. Write a program which has the struct Emp -> empid, empname, salary, address 
+type Address struct {
+hno, street, city, pin
+ }
+
+Accept the values from the end-user, for initial 5 employees, you should give an option for use to quit in between Q (if Condition) 
+then display the details 
+
+There is a need for contracting to eat, sleep, breath -> interface called Animal 
+If the user enters more than 5 employees then the size of the slice should be +5 
+
+
+
+
+
+
 
 
 
