@@ -105,7 +105,8 @@ var int1 int = 10
 var float1 float = 23 
 
 // this will not work 
-sum:=int1 + float1 
+
+`sum:=int1 + float1 `
 mismatched types from int and float 
 
 solution (wrap value in target type, like a function call float64(value)) 
