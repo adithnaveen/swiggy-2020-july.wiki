@@ -114,12 +114,31 @@ solution (wrap value in target type, like a function call float64(value))
 `sum:=float64(int1) + float1 `
 
 new(), make() - to initialize 
+1. new() - allocated but does not initialize the memory, result in zero storage, also returns the address 
+2. make() - allocated and initialized the memory, non-zero storage and returns the memory address 
+The make built-in function allocates and initializes an object of type slice, map, or chan (only).
+
+
 
 you don't have to take of memory deallocation - it's done automatically 
 
 
 
 
+func Errorf(format string, a ...interface{}) error
+func Printf(format string, a ...interface{}) (n int, err error)
+
+
+
+slice 
+mynumber = make([] int ,500000000, 3) 
+
+List number = new ArrayList<>(5); - size -> 0 
+
+-- Varun code 
+sort.Slice(ints, func(i, j int) bool {
+   return ints[i] > ints[j]
+})
 
 
 
@@ -128,20 +147,9 @@ you don't have to take of memory deallocation - it's done automatically
 
 
 
+type IntSlice []int
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+type MyString string 
 
 
 
