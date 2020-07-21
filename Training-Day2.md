@@ -53,5 +53,96 @@ Backlog
 
 Product  - All user stories from the product owner and stakeholder 
 
+### Go Lang - Day 2 
+----------------------------------
+
+Variable Decl 
+
+Explicit Decl (specify Data type) 
+prefix with var   = 
+var anInteger int = 10; 
+var aString string = "hello" 
+
+Implicit Decl (don't specify data type ) 
+:= assignment operator, without var 
+anInteger := 44 (will take the value and create the variable of the specific type) 
+aString :="How Are You" 
+
+
+constant (you cannot change the value once assigned) 
+
+explicit 
+     const anInteger int = 34; 
+
+implicit 
+     const aString = "hlo how are you " 
+
+Boolean - bool 
+String  - string 
+Integer -  uint8, uint16, uint32, uint64, int8, int16, int32, int64 
+Aliases - byte int, uint, uintptr 
+Folat -  folat32, float 64 
+Complex - complex64, complex128 
+
+
+Predeclared Complex Types 
+Data Collection - Arrays, Slices(dynamic), Maps, Structs 
+Language-Specific Constructs - Functions, Interfaces, Channels, Routies (Thread) 
+Data Management - Pointers 
+
+
+No implicit conversion 
+Ex: 
+var int1 int = 10 
+var float1 float = 23 
+
+// this will not work 
+sum:=int1 + float1 
+mismatched types from int and float 
+
+solution (wrap value in target type, like a function call float64(value)) 
+sum:=float64(int1) + float1 
+
+new(), make() - to initialize 
+you don't have to take of memory deallocation - it's done automatically 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
