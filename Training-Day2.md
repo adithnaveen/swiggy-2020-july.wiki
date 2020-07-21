@@ -44,8 +44,14 @@ Backlog
     Sprint - pertaining for the particular sprint 
          Epic -> User Stories (login, add the product to cart) 
          1 Sprint - 1 Epic 
+
          1 Epic - N User Stories 
+
          1 User Story - N Task 
+
          1 Task - N SubTask 
 
-    Product  - All user stories from the product owner and stakeholder 
+Product  - All user stories from the product owner and stakeholder 
+
+
+
