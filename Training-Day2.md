@@ -16,6 +16,9 @@ Water Fall Model
 - Testing 
 - Maintenance 
 
+
+ in agile 
+- No Manager (Scrum Master) 
 since it is smaller  it is faster 
 The investor (Stakeholder) can also be part of the developer 
 ~ definite time (story points - spends 8 hrs - 32 hrs of work = 3.75) 
@@ -29,7 +32,9 @@ Agile will never force you to take more work
 
 
 Project Selection (DDD) - Deliver Business Value 
+
 Talking stakeholder  - How the application is done (a few cases Given When Then) - BDD 
+
 you will validate the BL with Test cases (TDD) 
 
 
