@@ -78,16 +78,24 @@ implicit
      const aString = "hlo how are you " 
 
 Boolean - bool 
+
 String  - string 
+
 Integer -  uint8, uint16, uint32, uint64, int8, int16, int32, int64 
+
 Aliases - byte int, uint, uintptr 
+
 Folat -  folat32, float 64 
+
 Complex - complex64, complex128 
 
 
 Predeclared Complex Types 
+
 Data Collection - Arrays, Slices(dynamic), Maps, Structs 
+
 Language-Specific Constructs - Functions, Interfaces, Channels, Routies (Thread) 
+
 Data Management - Pointers 
 
 
@@ -101,9 +109,11 @@ sum:=int1 + float1
 mismatched types from int and float 
 
 solution (wrap value in target type, like a function call float64(value)) 
-sum:=float64(int1) + float1 
+
+`sum:=float64(int1) + float1 `
 
 new(), make() - to initialize 
+
 you don't have to take of memory deallocation - it's done automatically 
 
 
