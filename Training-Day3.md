@@ -178,6 +178,135 @@ library - folder
 
  
 
+class Hello {
+	Hello() {}
+	Hello(String name) {}
+}
+
+the struct will never contain methods 
+where class will have 
+
+
+
+ifx:= 3; x<10  {
+	// true 
+} else {
+	// false 
+}
+
+func DoSomething() {} 
+func AddValues(v1 int, v2 int) int {}
+func AddValues(v1 , v2 int) int {}
+func AddValues (values ... int) int {}
+func AddValues (name string, values ... int) int {}
+func AddValues (values ... int, name string) int {} (invalid )
+
+
+func AddValues (name string, values ... int) (int, string)  {}
+
+func AddValues (name string, values ... int) (num int, name string)  {
+	do not return the value 
+}
+
+libraries, module approach 
+
+
+
+
+
+
+library - folder 
+    impl - folder 
+	// import stringutil 
+	
+		main() {
+			FullName()
+		}
+		
+	stringutil - folder (package)
+	// import should be here 
+		FullName() -> strings.ToUpper()
+		FullNameNakedReturn()
+
+./library/impl> export GOPATH="<root folder where you are working>"
+./library/impl> go install 	
+
+
+
+	
+error 
+custom err 
+
+GO - defer 
+   Reading A File 
+   Writing content to  A File 
+   DB Connection 
+   
+java.lang; 
+
+class MyException extends Exception {}
+
+1000 / sec 
+func doSomeDBWork() {
+	try {
+		open() 
+		// do job  - 5ms (2ms broke )
+	}catch(Exception e) {} 
+	finally {
+		close()
+	}
+}
+
+
+
+
+
+
+
+
+func doSomeDBWork() {
+	defer close() // 100% (LIFO)
+	open() 
+
+}
+
+
+
+
+
+
+
+
+
+main
+
+
+ <-  top 
+
+
+
+prints 
+Connection Open 
+not defer in myFuct 
+i'm defer in myFunc
+do Work 
+Statement 2
+Statement 1 
+connection Close 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
