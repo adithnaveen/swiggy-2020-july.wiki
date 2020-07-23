@@ -65,19 +65,21 @@ Go - Goroutines - the methods are managed by go routine, there is no hardware in
  stack size is growable - shrinkable 
 
 
+***
 
-`class MyJob extends Thread {
 
-public void run(){
-   System.out.println("hl"); 
-}
-} 
+`class MyJob extends Thread {`
 
-class Impl {
-   public static void main(String[] args){
-     new  MyJob().start(); -> will invoke OS for creating a thread 
-   }
-}`
+`public void run(){`
+   `System.out.println("hl"); `
+`}`
+`} `
+
+`class Impl {`
+   `public static void main(String[] args){`
+     `new  MyJob().start(); -> will invoke OS for creating a thread `
+   `}`
+`}`
 
 
 
