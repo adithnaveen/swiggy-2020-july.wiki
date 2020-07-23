@@ -300,15 +300,58 @@ connection Close
 
 
 
+prints 
+Connection Open 
+not defer in myFuct 
+i'm defer in myFunc
+do Work 
+Statement 2
+Statement 1 
+connection Close 
 
 
 
+1. Problem statement - Business Values 
+2. Follow rules write the code - Technical Values 
+	GitHub - 
+	Flat file 
+	Model / Algorithm used for production 
+	Extract of Data 
+	Expected Output 
+	Presentation of Output 
+	Data -> Information (Parameters for Prediction)
+--
+	Testing 
+	Bench marking 
+	Cucurrency 
+	Http Req, Http Res 
+	RestAPI 
+	
+3. Timeline 
+     SLA 
+
+   how can you divide the work 
 
 
+.csv  
+OrderId Cost No Of Items CusotmerName Address  [items]  		lineitem 
+  101   300.    3.           Naveen      blr.     dosa.    		 1 
+  101   300.    3.           Naveen      blr.     Roti curry     2 
+  101   300.    3.           Naveen      blr.     Sweet  		 3 	
+  
 
 
+json 
+order {
+	orderId:101, 
+	cost:300, 
+	noofitems:3, 
+	customerName:"naveen", 
+	address:blr, 
+	items: [
+		dosa, roti curry, sweet 
+	]
+}
 
 
-
-
-
+ 
