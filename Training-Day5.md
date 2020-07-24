@@ -24,13 +24,18 @@ RMM
 
 
  1  - sending - http://yahoo.com/post/register - SWAMP OF POX
+
  	  getting - http://yahoo.com/get/register 
+
 	  updating - http://yahoo.com/update/register 
 
 
  2 - Verbs GET POST PUT DELETE OPTIONS TRACE - given the data 
+
       when you try to build the URI 
+
 	      GET /orders (dont say /getOrder) -> yahoo.com/orders
+
 		  POST /orders (dont say /postOrder) -> yahoo.com/orders
 		  GET /order/1 (dont say /getOneOrder)
 		  	  /orders/10/20.  -> http://localhost:5656/api/orders/888
