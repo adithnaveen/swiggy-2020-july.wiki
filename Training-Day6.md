@@ -154,3 +154,27 @@ Testing Commands
    `>  go test -tags=integration -v`
 
 
+
+
+
+GET /api/customers
+
+POST /api/customer/. -> request body 
+
+GET /api/customer/101 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
