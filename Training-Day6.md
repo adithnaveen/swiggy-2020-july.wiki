@@ -130,16 +130,27 @@ Working with GRPC
 Testing Commands 
 
 `   > go test `
+
    `>  go test -v`
+
    `> go test -v -bench .`
+
    `>  go test -v -bench . -run TTT `
+
    `>  go help test`
+
    `>  go test -v -bench . -run TTT -cpuprofile=prof.out`
+
    `>  go tool pprof prof.out`
+
    `>  go tool pprof prof.outclear`
+
    `>  go test -tags=unit -v`
-`- using tags `
+
+- using tags 
+
    `>  go test -tags=unit -v`
+
    `>  go test -tags=integration -v`
 
 
