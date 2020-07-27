@@ -147,7 +147,7 @@ Testing Commands
 
    `>  go test -tags=unit -v`
 
-- using tags 
+- using tags (Note: first line of the test file to have `//build unit`
 
    `>  go test -tags=unit -v`
 
