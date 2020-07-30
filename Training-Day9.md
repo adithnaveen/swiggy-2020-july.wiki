@@ -45,3 +45,5 @@ Dynamodb(Cloud) + GoLang integration link
 
 https://github.com/awsdocs/aws-doc-sdk-examples/tree/master/go/example_code/dynamodb
 
+
+https://docs.aws.amazon.com/sdk-for-go/v1/developer-guide/using-dynamodb-with-go-sdk.html
