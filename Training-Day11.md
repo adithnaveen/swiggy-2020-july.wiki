@@ -10,18 +10,28 @@ api gateway - (varun/shubham)
 Docker 
 
 `> docker pull hello-world `
+
 `> docker run hello-world `
+
 `> docker images `
+
 `> docker ps `
+
 `> docker ps -a `
+
 `> docker stop <containerid> `
+
 `> docker rm <containerid> - active `
-`26ff5e55c60f`
+
+
 `> docker images `
 `// before the remove the containers `
+
 `> docker rmi -f  <imageid>`
 
+
 // create docker imaged from Dockerfile 
+
 `> docker build -t go-gin-img:1.1.1 . `
 
 // to create containers 
@@ -32,14 +42,20 @@ Docker
 `> docker stats `
 
 syntax:  docker tag imageName:tag adithnaveen/name-to-be-pushed 
+
 `> docker tag go-gin-img:1.1.1 adithnaveen/go-gin-cloud-swiggy`
 
 steps 
 `1. set your GOOS="linux"`
+
 `2. set GOARCH="amd64"`
+
 `3. go install (executable file )`
+
 `4. copy executable to docker `
+
 `5. ./filename`
+
 
 
 
